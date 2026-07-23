@@ -1,0 +1,5 @@
+DATASET SHAPE AND INFO
+==================================================
+Total Rows: 9994
+Total Columns: 21
+Data Size: 8.27 MB

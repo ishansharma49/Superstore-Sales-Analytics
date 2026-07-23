@@ -1,0 +1,264 @@
+
+Order ID
+==================================================
+Unique Values: 5009
+
+Value Counts:
+Order ID
+CA-2017-100111    14
+CA-2017-157987    12
+US-2016-108504    11
+CA-2016-165330    11
+CA-2015-131338    10
+                  ..
+US-2015-151435     1
+CA-2017-163566     1
+CA-2016-125794     1
+CA-2014-110422     1
+CA-2017-119914     1
+Name: count, Length: 5009, dtype: int64
+
+
+Ship Mode
+==================================================
+Unique Values: 4
+
+Value Counts:
+Ship Mode
+Standard Class    5968
+Second Class      1945
+First Class       1538
+Same Day           543
+Name: count, dtype: int64
+
+
+Customer ID
+==================================================
+Unique Values: 793
+
+Value Counts:
+Customer ID
+WB-21850    37
+MA-17560    34
+JL-15835    34
+PP-18955    34
+JD-15895    32
+            ..
+JR-15700     1
+AO-10810     1
+LD-16855     1
+CJ-11875     1
+RE-19405     1
+Name: count, Length: 793, dtype: int64
+
+
+Customer Name
+==================================================
+Unique Values: 793
+
+Value Counts:
+Customer Name
+William Brown        37
+Matt Abelman         34
+John Lee             34
+Paul Prost           34
+Jonathan Doherty     32
+                     ..
+Jocasta Rupert        1
+Anthony O'Donnell     1
+Lela Donovan          1
+Carl Jackson          1
+Ricardo Emerson       1
+Name: count, Length: 793, dtype: int64
+
+
+Segment
+==================================================
+Unique Values: 3
+
+Value Counts:
+Segment
+Consumer       5191
+Corporate      3020
+Home Office    1783
+Name: count, dtype: int64
+
+
+Country
+==================================================
+Unique Values: 1
+
+Value Counts:
+Country
+United States    9994
+Name: count, dtype: int64
+
+
+City
+==================================================
+Unique Values: 531
+
+Value Counts:
+City
+New York City        915
+Los Angeles          747
+Philadelphia         537
+San Francisco        510
+Seattle              428
+                    ... 
+Aberdeen               1
+Hagerstown             1
+Arlington Heights      1
+San Luis Obispo        1
+Springdale             1
+Name: count, Length: 531, dtype: int64
+
+
+State
+==================================================
+Unique Values: 49
+
+Value Counts:
+State
+California              2001
+New York                1128
+Texas                    985
+Pennsylvania             587
+Washington               506
+Illinois                 492
+Ohio                     469
+Florida                  383
+Michigan                 255
+North Carolina           249
+Arizona                  224
+Virginia                 224
+Georgia                  184
+Tennessee                183
+Colorado                 182
+Indiana                  149
+Kentucky                 139
+Massachusetts            135
+New Jersey               130
+Oregon                   124
+Wisconsin                110
+Maryland                 105
+Delaware                  96
+Minnesota                 89
+Connecticut               82
+Missouri                  66
+Oklahoma                  66
+Alabama                   61
+Arkansas                  60
+Rhode Island              56
+Utah                      53
+Mississippi               53
+South Carolina            42
+Louisiana                 42
+Nevada                    39
+Nebraska                  38
+New Mexico                37
+Iowa                      30
+New Hampshire             27
+Kansas                    24
+Idaho                     21
+Montana                   15
+South Dakota              12
+Vermont                   11
+District of Columbia      10
+Maine                      8
+North Dakota               7
+West Virginia              4
+Wyoming                    1
+Name: count, dtype: int64
+
+
+Region
+==================================================
+Unique Values: 4
+
+Value Counts:
+Region
+West       3203
+East       2848
+Central    2323
+South      1620
+Name: count, dtype: int64
+
+
+Product ID
+==================================================
+Unique Values: 1862
+
+Value Counts:
+Product ID
+OFF-PA-10001970    19
+TEC-AC-10003832    18
+FUR-FU-10004270    16
+FUR-CH-10001146    15
+TEC-AC-10003628    15
+                   ..
+TEC-PH-10002817     1
+TEC-MA-10003589     1
+OFF-AP-10003099     1
+TEC-PH-10002645     1
+OFF-ST-10001627     1
+Name: count, Length: 1862, dtype: int64
+
+
+Category
+==================================================
+Unique Values: 3
+
+Value Counts:
+Category
+Office Supplies    6026
+Furniture          2121
+Technology         1847
+Name: count, dtype: int64
+
+
+Sub-Category
+==================================================
+Unique Values: 17
+
+Value Counts:
+Sub-Category
+Binders        1523
+Paper          1370
+Furnishings     957
+Phones          889
+Storage         846
+Art             796
+Accessories     775
+Chairs          617
+Appliances      466
+Labels          364
+Tables          319
+Envelopes       254
+Bookcases       228
+Fasteners       217
+Supplies        190
+Machines        115
+Copiers          68
+Name: count, dtype: int64
+
+
+Product Name
+==================================================
+Unique Values: 1850
+
+Value Counts:
+Product Name
+Staple envelope                                           48
+Easy-staple paper                                         46
+Staples                                                   46
+Avery Non-Stick Binders                                   20
+Staples in misc. colors                                   19
+                                                          ..
+RCA ViSYS 25425RE1 Corded phone                            1
+Cisco 8961 IP Phone Charcoal                               1
+Eureka Hand Vacuum, Bagless                                1
+LG G2                                                      1
+Eldon Jumbo ProFile Portable File Boxes Graphite/Black     1
+Name: count, Length: 1850, dtype: int64
+
